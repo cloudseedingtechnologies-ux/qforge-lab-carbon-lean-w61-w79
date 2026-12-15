@@ -1,0 +1,8 @@
+'QForgeWave74.split32_disjoint_filter_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave74.even_zero_nullity_sharp_pigeonhole_exact_distance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave74.wave71_true_exact_d24_c54_c60k14_and_slabs19_20_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave74.mutant_M94_wave71_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

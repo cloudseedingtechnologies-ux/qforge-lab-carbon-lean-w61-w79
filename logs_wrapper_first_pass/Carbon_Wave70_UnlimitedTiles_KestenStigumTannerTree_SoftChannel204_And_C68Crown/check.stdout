@@ -1,0 +1,6 @@
+LEAN_OK_NANODA_OK Carbon_Wave70_UnlimitedTiles_KestenStigumTannerTree_SoftChannel204_And_C68Crown.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave70_UnlimitedTiles_KestenStigumTannerTree_SoftChannel204_And_C68Crown/lean436_Carbon_Wave70_UnlimitedTiles_KestenStigumTannerTree_SoftChannel204_And_C68Crown.log
+'QForgeWave70.unlimited_tile_pertile_logical_decomposition_zmod2' depends on axioms: [propext,
+'QForgeWave70.metacheck_class_partition_d4_localization' depends on axioms: [propext]
+'QForgeWave70.submodular_neighborhood_width_and_tanner_coz_crush' depends on axioms: [propext,
+'QForgeWave70.softchannel204_biased_contraction_and_c68_crown' depends on axioms: [propext,
+'QForgeWave70.mutant_M90_wave67_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

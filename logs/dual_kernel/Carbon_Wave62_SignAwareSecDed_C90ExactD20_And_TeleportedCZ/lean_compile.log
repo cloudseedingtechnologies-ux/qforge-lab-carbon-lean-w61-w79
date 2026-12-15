@@ -1,0 +1,11 @@
+'Wave62SignAwareC90CZ.sign_aware_secded_unique_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave62SignAwareC90CZ.sign_aware_llr_strict_direction_separation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave62SignAwareC90CZ.c90xd8_orbit_balanced_exact_d20_completeness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave62SignAwareC90CZ.c90xd8_median_mirror_comb367_9_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave62SignAwareC90CZ.teleported_cz_symplectic_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave62SignAwareC90CZ.teleported_cz_zero_spectator_crosstalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave62SignAwareC90CZ.mutant_M82_signaware_and_c90_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

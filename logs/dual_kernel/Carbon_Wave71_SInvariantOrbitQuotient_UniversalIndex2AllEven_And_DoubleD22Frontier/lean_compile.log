@@ -1,0 +1,4 @@
+'QForgeWave71.sinv_orbit_min_quotient_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave71.universal_index2_alleven_parity_zmod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave71.wave68_double_d22_frontier_sbkey_and_slab16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave71.mutant_M91_wave68_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

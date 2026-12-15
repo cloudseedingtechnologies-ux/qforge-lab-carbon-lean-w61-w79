@@ -1,0 +1,20 @@
+'Wave65ExactD22PerTile.all_ones_rowspace_forces_even_kernel_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.even_parity_lifts_le20_to_exact_d22' depends on axioms: [propext, Quot.sound]
+'Wave65ExactD22PerTile.css_xz_permutation_isometry_preserves_kernel_and_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.t10_three_case_disjoint_and_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.t10_mirror_maps_caseC_to_caseB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave65ExactD22PerTile.c72xd8_exact_d22_arithmetic_and_t10_bijection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.pertile_independent_rescue_strict_work_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.mutant_M85_wave62_d22_parity_iso_and_pertile_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

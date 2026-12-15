@@ -1,0 +1,12 @@
+<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/mutant/Carbon_Wave79_L2StateCoop_C60K14D24_S3K18D22_And_Slabs29_30.lean:26:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  a ≥ 1
+where
+ a := ↑d / 2
+'QForgeWave79.odd_to_even_lift' depends on axioms: [sorryAx]
+'QForgeWave79.l2state_coop_disjoint_bucket_dispatch_and_involution_factor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave79.c60_k14_true_exact_d24_and_wave76_pigeonholes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave79.wave76_exact_counts_and_slabs29_30_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave79.mutant_M99_wave76_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+'Wave64FrontierCert.exact_bracket_and_closure_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave64FrontierCert.orbit_balanced_exact_d_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave64FrontierCert.sparse_active_secded_exact_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave64FrontierCert.armf_nll_fusion_dominates_constituents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave64FrontierCert.adaptive_signaware_strict_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave64FrontierCert.parallel_cz_involution_and_zero_spectator_crosstalk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave64FrontierCert.mutant_M84_wave61_factory_cz_and_adaptive_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

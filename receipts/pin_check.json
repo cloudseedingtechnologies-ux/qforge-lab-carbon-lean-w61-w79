@@ -1,0 +1,120 @@
+{
+ "comparator_receipt": "wave76_lean_comparator_v3_3_99of99.json",
+ "pins_match": 19,
+ "files": [
+  {
+   "file": "Carbon_Wave61_MedianMirrorExactD20_SecDedMetacheck_And_FTClifford.lean",
+   "sha256_prefix": "d8b1bd848ba8e805",
+   "pin": "d8b1bd848ba8e805",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave62_SignAwareSecDed_C90ExactD20_And_TeleportedCZ.lean",
+   "sha256_prefix": "f4547fd437a9ba59",
+   "pin": "f4547fd437a9ba59",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave63_MultiTileL2Factory_SignAwareLSE_And_FrontierD24.lean",
+   "sha256_prefix": "5c7b3d77e7190f42",
+   "pin": "5c7b3d77e7190f42",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave64_DistanceGuidedBMMA_AdaptiveArmFSecDed_And_AutCliffordCert.lean",
+   "sha256_prefix": "aace3ace4115cba7",
+   "pin": "aace3ace4115cba7",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave65_ExactD22EvenParity_XZIsometry_T10MedianMirror_And_PerTileRescue.lean",
+   "sha256_prefix": "8825de662d13ae46",
+   "pin": "8825de662d13ae46",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave66_Red512SoA_T9Mirror_PerTileT6Scaling_And_C72D22Crown.lean",
+   "sha256_prefix": "bfeb16a7a95c334d",
+   "pin": "bfeb16a7a95c334d",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave67_AllEvenCosetFamily_NoiseInjUBSoundness_And_DoubleD22Frontier.lean",
+   "sha256_prefix": "df2be9af67241cd7",
+   "pin": "df2be9af67241cd7",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave68_Red256SoA_TrueExactD22_KD2Gt20_And_C66D22Frontier.lean",
+   "sha256_prefix": "e06a21094656ee96",
+   "pin": "e06a21094656ee96",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave69_C66AllQubitClifford_12TickHCNOT_And_C68D22Frontier.lean",
+   "sha256_prefix": "34f38a097ba1ddd0",
+   "pin": "34f38a097ba1ddd0",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave70_UnlimitedTiles_KestenStigumTannerTree_SoftChannel204_And_C68Crown.lean",
+   "sha256_prefix": "10e2b5426fa03582",
+   "pin": "10e2b5426fa03582",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave71_SInvariantOrbitQuotient_UniversalIndex2AllEven_And_DoubleD22Frontier.lean",
+   "sha256_prefix": "2b239f6ecdfdda34",
+   "pin": "2b239f6ecdfdda34",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave72_WorldFirstExactD24_S6ZeroNullityInlineQ64_And_C78Crown.lean",
+   "sha256_prefix": "9a1cf2e42f1284fb",
+   "pin": "9a1cf2e42f1284fb",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave73_MultiFamilyCosetXZIso_DPBandPartition_And_C76Slab18.lean",
+   "sha256_prefix": "2db3ae01292d14c7",
+   "pin": "2db3ae01292d14c7",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave74_WarpCoopSplit32_TrueExactD24C54_And_Slabs19_20.lean",
+   "sha256_prefix": "c47c83c190912ff4",
+   "pin": "c47c83c190912ff4",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave75_S3C2_TrueExactD24_UniversalQuotient_And_Slabs21_22.lean",
+   "sha256_prefix": "c203442adf16c22d",
+   "pin": "c203442adf16c22d",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave76_C84S3_ExactD24_DoubleA4C3_BktJoin_Slabs23_24.lean",
+   "sha256_prefix": "91612888f244a62d",
+   "pin": "91612888f244a62d",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave77_CompactSlot4B_C84A4K18_D22_And_Slabs25_26.lean",
+   "sha256_prefix": "3a0167768f2832c1",
+   "pin": "3a0167768f2832c1",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave78_QuadIA64_S3C2_K22_C72D24_And_Slabs27_28.lean",
+   "sha256_prefix": "a874790b7c32ae06",
+   "pin": "a874790b7c32ae06",
+   "match": true
+  },
+  {
+   "file": "Carbon_Wave79_L2StateCoop_C60K14D24_S3K18D22_And_Slabs29_30.lean",
+   "sha256_prefix": "9a1e4830b9643fda",
+   "pin": "9a1e4830b9643fda",
+   "match": true
+  }
+ ]
+}

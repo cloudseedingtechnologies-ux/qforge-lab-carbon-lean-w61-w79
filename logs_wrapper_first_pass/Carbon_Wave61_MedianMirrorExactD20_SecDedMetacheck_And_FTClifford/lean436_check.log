@@ -1,0 +1,33 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/lean/Carbon_Wave61_MedianMirrorExactD20_SecDedMetacheck_And_FTClifford.lean
+elan_home=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-14T22:03:54-08:00
+print_axioms_in_file=yes
+'median_mirror_exact_bijection_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'orbit_balanced_uniform_target_exact_d' depends on axioms: [propext]
+'native_metacheck_data_annihilation_and_secded_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'involution_cnot_swap_and_cz_symplectic_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M81_wave57_alpha_needed_t10_while_wave58_31_60_closes_at_t9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=14
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+export_decls=hockey_stick_zero_w61
+vandermonde_split_w61
+hammingWtZ2
+hammingWtZ2_add_le
+hammingWtZ2_single_one
+median_mirror_exact_bijection_split
+orbit_balanced_uniform_target_exact_d
+native_metacheck_data_annihilation_and_secded_uniqueness
+involution_cnot_swap_and_cz_symplectic_conjugacy
+mutant_M81_wave57_alpha_needed_t10_while_wave58_31_60_closes_at_t9
+olean_rc=0 export_rc=0 export_bytes=30586221
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-14T22:04:17-08:00

@@ -1,0 +1,7 @@
+'median_mirror_exact_bijection_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'orbit_balanced_uniform_target_exact_d' depends on axioms: [propext]
+'native_metacheck_data_annihilation_and_secded_uniqueness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'involution_cnot_swap_and_cz_symplectic_conjugacy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M81_wave57_alpha_needed_t10_while_wave58_31_60_closes_at_t9' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,28 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/lean/Carbon_Wave69_C66AllQubitClifford_12TickHCNOT_And_C68D22Frontier.lean
+elan_home=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-14T22:04:25-08:00
+print_axioms_in_file=yes
+'QForgeWave69.c68_n544_k12_exact_d22_completeness_and_1p29Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave69.bridge_lifted_spectator_zero_crosstalk_zmod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave69.c60_k20_12tick_hcnot_and_gauged_d5_escape_invariants' does not depend on any axioms
+'QForgeWave69.c66_allqubit_clifford_factories_and_c60_k24_sniper' depends on axioms: [propext, Quot.sound]
+'QForgeWave69.mutant_M89_wave66_c68_and_spectator_lift_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=3
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+export_decls=c68_n544_k12_exact_d22_completeness_and_1p29Q
+bridge_lifted_spectator_zero_crosstalk_zmod2
+c60_k20_12tick_hcnot_and_gauged_d5_escape_invariants
+c66_allqubit_clifford_factories_and_c60_k24_sniper
+mutant_M89_wave66_c68_and_spectator_lift_sharpness
+olean_rc=0 export_rc=0 export_bytes=173
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=0
+nanoda_neg_noPropext rc=0
+finished=2026-12-14T22:04:35-08:00

@@ -1,0 +1,33 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/lean/Carbon_Wave67_AllEvenCosetFamily_NoiseInjUBSoundness_And_DoubleD22Frontier.lean
+elan_home=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-14T22:04:15-08:00
+print_axioms_in_file=yes
+'QForgeWave67.alleven_cyclic_alternating_parity_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave67.gf2_stabilizer_polish_preserves_css_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave67.c60_n480_k14_exact_d22_completeness_and_kd2_gt14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave67.wave64_crown_clifford_and_ub_siege_invariants' does not depend on any axioms
+'QForgeWave67.mutant_M87_wave64_alleven_parity_and_d22_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+export_decls=hammingWeight
+zmod2_eq_zero_or_one
+sum_zmod2_eq_cast_hammingWeight
+alleven_cyclic_alternating_parity_theorem
+gf2_stabilizer_polish_preserves_css_logical
+c60_n480_k14_exact_d22_completeness_and_kd2_gt14
+wave64_crown_clifford_and_ub_siege_invariants
+mutant_M87_wave64_alleven_parity_and_d22_sharpness
+olean_rc=0 export_rc=0 export_bytes=173
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=0
+nanoda_neg_noPropext rc=0
+finished=2026-12-14T22:04:25-08:00

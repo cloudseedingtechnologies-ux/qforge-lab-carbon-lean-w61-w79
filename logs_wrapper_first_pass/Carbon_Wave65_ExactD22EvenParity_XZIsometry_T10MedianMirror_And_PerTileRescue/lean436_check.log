@@ -1,0 +1,48 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/lean/Carbon_Wave65_ExactD22EvenParity_XZIsometry_T10MedianMirror_And_PerTileRescue.lean
+elan_home=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-14T22:04:15-08:00
+print_axioms_in_file=yes
+'Wave65ExactD22PerTile.all_ones_rowspace_forces_even_kernel_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.even_parity_lifts_le20_to_exact_d22' depends on axioms: [propext, Quot.sound]
+'Wave65ExactD22PerTile.css_xz_permutation_isometry_preserves_kernel_and_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.t10_three_case_disjoint_and_exhaustive' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.t10_mirror_maps_caseC_to_caseB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave65ExactD22PerTile.c72xd8_exact_d22_arithmetic_and_t10_bijection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.pertile_independent_rescue_strict_work_dominance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Wave65ExactD22PerTile.mutant_M85_wave62_d22_parity_iso_and_pertile_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+export_decls=hammingWeight
+zmod2_eq_zero_or_one
+zmod2_sum_eq_hammingWeight
+even_of_natCast_zmod2_eq_zero
+all_ones_rowspace_forces_even_kernel_weight
+even_parity_lifts_le20_to_exact_d22
+css_xz_permutation_isometry_preserves_kernel_and_weight
+t10_three_case_disjoint_and_exhaustive
+t10_mirror_maps_caseC_to_caseB
+c72xd8_exact_d22_arithmetic_and_t10_bijection
+pertile_independent_rescue_strict_work_dominance
+mutant_M85_wave62_d22_parity_iso_and_pertile_sharpness
+olean_rc=0 export_rc=0 export_bytes=173
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=0
+nanoda_neg_noPropext rc=0
+finished=2026-12-14T22:04:25-08:00

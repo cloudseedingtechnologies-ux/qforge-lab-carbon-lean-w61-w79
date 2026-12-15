@@ -1,0 +1,6 @@
+'QForgeWave76.bkt_join_partition_cover_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave76.s3_sinv_alpha_pigeonhole_exact_d24' depends on axioms: [propext, Quot.sound]
+'QForgeWave76.wave73_c84s3_d24_double_a4c3_and_slabs23_24_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave76.mutant_M96_wave73_sharpness' does not depend on any axioms

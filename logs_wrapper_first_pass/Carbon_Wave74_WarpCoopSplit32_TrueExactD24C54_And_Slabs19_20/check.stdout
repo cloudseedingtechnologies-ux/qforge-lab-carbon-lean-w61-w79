@@ -1,0 +1,5 @@
+LEAN_OK_NANODA_OK Carbon_Wave74_WarpCoopSplit32_TrueExactD24C54_And_Slabs19_20.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave74_WarpCoopSplit32_TrueExactD24C54_And_Slabs19_20/lean436_Carbon_Wave74_WarpCoopSplit32_TrueExactD24C54_And_Slabs19_20.log
+'QForgeWave74.split32_disjoint_filter_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave74.even_zero_nullity_sharp_pigeonhole_exact_distance' depends on axioms: [propext,
+'QForgeWave74.wave71_true_exact_d24_c54_c60k14_and_slabs19_20_invariants' depends on axioms: [propext,
+'QForgeWave74.mutant_M94_wave71_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

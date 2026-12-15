@@ -1,0 +1,28 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/lean/Carbon_Wave72_WorldFirstExactD24_S6ZeroNullityInlineQ64_And_C78Crown.lean
+elan_home=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-14T22:04:26-08:00
+print_axioms_in_file=yes
+'QForgeWave72.zero_nullity_single_block_sharp_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave72.c66_s6_zero_nullity_t_le_11' depends on axioms: [propext, Quot.sound]
+'QForgeWave72.subword_early_reject_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave72.wave69_exact_d24_c66_8th_d22_c76_and_c78_slab17_invariants' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave72.mutant_M92_wave69_sharpness' depends on axioms: [propext, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=4
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+export_decls=zero_nullity_single_block_sharp_pigeonhole
+c66_s6_zero_nullity_t_le_11
+subword_early_reject_soundness
+wave69_exact_d24_c66_8th_d22_c76_and_c78_slab17_invariants
+mutant_M92_wave69_sharpness
+olean_rc=0 export_rc=0 export_bytes=173
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=0
+nanoda_neg_noPropext rc=0
+finished=2026-12-14T22:04:36-08:00

@@ -1,0 +1,28 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/lean/Carbon_Wave68_Red256SoA_TrueExactD22_KD2Gt20_And_C66D22Frontier.lean
+elan_home=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-14T22:04:17-08:00
+print_axioms_in_file=yes
+'QForgeWave68.red256_soa_16byte_early_reject_soundness' depends on axioms: [propext, Quot.sound]
+'QForgeWave68.c60_n480_k20_true_exact_d22_and_kd2_gt20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave68.c66_n528_k12_exact_d22_completeness_and_kd2_eq11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave68.c60_k20_k14_dual_crown_symplectic_and_multitile_invariants' does not depend on any axioms
+'QForgeWave68.mutant_M88_wave65_red256_k20_and_c66_sharpness' does not depend on any axioms
+compile_cmd=lake env lean rc=0 wall_s=3
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+export_decls=red256_soa_16byte_early_reject_soundness
+c60_n480_k20_true_exact_d22_and_kd2_gt20
+c66_n528_k12_exact_d22_completeness_and_kd2_eq11
+c60_k20_k14_dual_crown_symplectic_and_multitile_invariants
+mutant_M88_wave65_red256_k20_and_c66_sharpness
+olean_rc=0 export_rc=0 export_bytes=173
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=0
+nanoda_neg_noPropext rc=0
+finished=2026-12-14T22:04:26-08:00

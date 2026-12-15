@@ -1,0 +1,4 @@
+'QForgeWave78.quad_ia_active_lane_partition_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave78.c72_s2_alleven_true_exact_d24_closure' depends on axioms: [propext, Quot.sound]
+'QForgeWave78.wave75_exact_counts_and_slabs27_28_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave78.mutant_M98_wave75_sharpness' does not depend on any axioms

@@ -1,0 +1,32 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/lean/Carbon_Wave70_UnlimitedTiles_KestenStigumTannerTree_SoftChannel204_And_C68Crown.lean
+elan_home=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=<home>/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-14T22:04:25-08:00
+print_axioms_in_file=yes
+'QForgeWave70.unlimited_tile_pertile_logical_decomposition_zmod2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave70.metacheck_class_partition_d4_localization' depends on axioms: [propext]
+'QForgeWave70.submodular_neighborhood_width_and_tanner_coz_crush' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave70.softchannel204_biased_contraction_and_c68_crown' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave70.mutant_M90_wave67_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=3
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+export_decls=unlimited_tile_pertile_logical_decomposition_zmod2
+metacheck_class_partition_d4_localization
+submodular_neighborhood_width_and_tanner_coz_crush
+softchannel204_biased_contraction_and_c68_crown
+mutant_M90_wave67_sharpness
+olean_rc=0 export_rc=0 export_bytes=173
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=0
+nanoda_neg_noPropext rc=0
+finished=2026-12-14T22:04:35-08:00

@@ -1,0 +1,5 @@
+LEAN_OK_NANODA_OK Carbon_Wave73_MultiFamilyCosetXZIso_DPBandPartition_And_C76Slab18.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave73_MultiFamilyCosetXZIso_DPBandPartition_And_C76Slab18/lean436_Carbon_Wave73_MultiFamilyCosetXZIso_DPBandPartition_And_C76Slab18.log
+'QForgeWave73.xz_perm_isometry_preserves_weight_and_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave73.contiguous_dp_band_partition_exact_unique_cover' depends on axioms: [propext,
+'QForgeWave73.wave70_multifamily_d22_frontier_and_c76_slab18_invariants' depends on axioms: [propext,
+'QForgeWave73.mutant_M93_wave70_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

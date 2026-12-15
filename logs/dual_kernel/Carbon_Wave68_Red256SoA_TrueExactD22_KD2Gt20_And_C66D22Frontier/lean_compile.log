@@ -1,0 +1,7 @@
+'QForgeWave68.red256_soa_16byte_early_reject_soundness' depends on axioms: [propext, Quot.sound]
+'QForgeWave68.c60_n480_k20_true_exact_d22_and_kd2_gt20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave68.c66_n528_k12_exact_d22_completeness_and_kd2_eq11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave68.c60_k20_k14_dual_crown_symplectic_and_multitile_invariants' does not depend on any axioms
+'QForgeWave68.mutant_M88_wave65_red256_k20_and_c66_sharpness' does not depend on any axioms

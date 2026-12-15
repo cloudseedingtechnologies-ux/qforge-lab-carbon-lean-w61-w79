@@ -1,0 +1,5 @@
+LEAN_OK_NANODA_OK Carbon_Wave78_QuadIA64_S3C2_K22_C72D24_And_Slabs27_28.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave78_QuadIA64_S3C2_K22_C72D24_And_Slabs27_28/lean436_Carbon_Wave78_QuadIA64_S3C2_K22_C72D24_And_Slabs27_28.log
+'QForgeWave78.quad_ia_active_lane_partition_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave78.c72_s2_alleven_true_exact_d24_closure' depends on axioms: [propext, Quot.sound]
+'QForgeWave78.wave75_exact_counts_and_slabs27_28_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave78.mutant_M98_wave75_sharpness' does not depend on any axioms

@@ -1,0 +1,11 @@
+'QForgeWave66.c105_red512_exact_d20_orbit_completeness' depends on axioms: [propext, Quot.sound]
+'QForgeWave66.c84_red384_exact_d20_orbit_completeness' depends on axioms: [propext, Quot.sound]
+'QForgeWave66.t9_symmetric_median_mirror_vandermonde_bijection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave66.wave63_concrete_t9_cardinalities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave66.red512_soa_independent_word_early_reject_soundness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave66.pertile_independent_t6_work_domination_and_c72_kd2_gt10' depends on axioms: [propext]
+'QForgeWave66.mutant_M86_wave63_t9_mirror_c105_and_earlyreject_sharpness' does not depend on any axioms

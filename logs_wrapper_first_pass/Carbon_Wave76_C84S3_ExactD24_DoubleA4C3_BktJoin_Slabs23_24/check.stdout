@@ -1,0 +1,5 @@
+LEAN_OK_NANODA_OK Carbon_Wave76_C84S3_ExactD24_DoubleA4C3_BktJoin_Slabs23_24.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave76_C84S3_ExactD24_DoubleA4C3_BktJoin_Slabs23_24/lean436_Carbon_Wave76_C84S3_ExactD24_DoubleA4C3_BktJoin_Slabs23_24.log
+'QForgeWave76.bkt_join_partition_cover_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave76.s3_sinv_alpha_pigeonhole_exact_d24' depends on axioms: [propext, Quot.sound]
+'QForgeWave76.wave73_c84s3_d24_double_a4c3_and_slabs23_24_invariants' depends on axioms: [propext,
+'QForgeWave76.mutant_M96_wave73_sharpness' does not depend on any axioms

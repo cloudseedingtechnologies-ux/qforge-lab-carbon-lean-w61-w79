@@ -1,0 +1,4 @@
+'QForgeWave77.compact_slot_4b_encoding_sound_and_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave77.a4c3_k18_sinv_all_even_exact_d22_lifting' depends on axioms: [propext, Quot.sound]
+'QForgeWave77.wave74_c84a4k18_d22_and_slabs25_26_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave77.mutant_M97_wave74_sharpness' depends on axioms: [propext]

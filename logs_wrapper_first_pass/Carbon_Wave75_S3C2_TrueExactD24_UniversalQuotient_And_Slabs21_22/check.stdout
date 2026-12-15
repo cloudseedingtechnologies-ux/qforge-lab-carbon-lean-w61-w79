@@ -1,0 +1,5 @@
+LEAN_OK_NANODA_OK Carbon_Wave75_S3C2_TrueExactD24_UniversalQuotient_And_Slabs21_22.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave75_S3C2_TrueExactD24_UniversalQuotient_And_Slabs21_22/lean436_Carbon_Wave75_S3C2_TrueExactD24_UniversalQuotient_And_Slabs21_22.log
+'QForgeWave75.universal_alleven_xz_iso_true_exact_d_closure' depends on axioms: [propext, Quot.sound]
+'QForgeWave75.untouched_z_disjoint_zero_bridge_deformation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave75.wave72_s3c2_true_exact_d24_and_slabs21_22_invariants' depends on axioms: [propext,
+'QForgeWave75.mutant_M95_wave72_sharpness' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+LEAN_OK_NANODA_OK Carbon_Wave63_MultiTileL2Factory_SignAwareLSE_And_FrontierD24.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave63_MultiTileL2Factory_SignAwareLSE_And_FrontierD24/lean436_Carbon_Wave63_MultiTileL2Factory_SignAwareLSE_And_FrontierD24.log
+'Wave63MultiTileFusedFrontier.blockDiag_mulVec_decoupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave63MultiTileFusedFrontier.blockDiag_css_orthog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Wave63MultiTileFusedFrontier.multitile_css_exact_distance_preservation' depends on axioms: [propext,
+'Wave63MultiTileFusedFrontier.multitile_amortized_latency_speedup' depends on axioms: [propext,
+'Wave63MultiTileFusedFrontier.fused_post_res_metacheck_exact_equivalence' depends on axioms: [propext,
+'Wave63MultiTileFusedFrontier.confidence_gated_signaware_strict_separation' depends on axioms: [propext,
+'Wave63MultiTileFusedFrontier.frontier_aut_exact_d_completeness' depends on axioms: [propext,
+'Wave63MultiTileFusedFrontier.mutant_M83_l2_packing_confidence_and_d24_sharpness' depends on axioms: [propext,

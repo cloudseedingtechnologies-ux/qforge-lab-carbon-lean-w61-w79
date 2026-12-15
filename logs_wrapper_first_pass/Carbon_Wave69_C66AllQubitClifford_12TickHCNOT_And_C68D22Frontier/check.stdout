@@ -1,0 +1,6 @@
+LEAN_OK_NANODA_OK Carbon_Wave69_C66AllQubitClifford_12TickHCNOT_And_C68D22Frontier.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave69_C66AllQubitClifford_12TickHCNOT_And_C68D22Frontier/lean436_Carbon_Wave69_C66AllQubitClifford_12TickHCNOT_And_C68D22Frontier.log
+'QForgeWave69.c68_n544_k12_exact_d22_completeness_and_1p29Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave69.bridge_lifted_spectator_zero_crosstalk_zmod2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave69.c60_k20_12tick_hcnot_and_gauged_d5_escape_invariants' does not depend on any axioms
+'QForgeWave69.c66_allqubit_clifford_factories_and_c60_k24_sniper' depends on axioms: [propext, Quot.sound]
+'QForgeWave69.mutant_M89_wave66_c68_and_spectator_lift_sharpness' depends on axioms: [propext,

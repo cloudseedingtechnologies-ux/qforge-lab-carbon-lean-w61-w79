@@ -1,0 +1,6 @@
+LEAN_OK_NANODA_OK Carbon_Wave72_WorldFirstExactD24_S6ZeroNullityInlineQ64_And_C78Crown.lean log=<home>/projects/qforge-atlas/external/carbon-lean-w61-79-replay-2026-12-14/logs/Carbon_Wave72_WorldFirstExactD24_S6ZeroNullityInlineQ64_And_C78Crown/lean436_Carbon_Wave72_WorldFirstExactD24_S6ZeroNullityInlineQ64_And_C78Crown.log
+'QForgeWave72.zero_nullity_single_block_sharp_pigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave72.c66_s6_zero_nullity_t_le_11' depends on axioms: [propext, Quot.sound]
+'QForgeWave72.subword_early_reject_soundness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave72.wave69_exact_d24_c66_8th_d22_c76_and_c78_slab17_invariants' depends on axioms: [propext,
+'QForgeWave72.mutant_M92_wave69_sharpness' depends on axioms: [propext, Quot.sound]

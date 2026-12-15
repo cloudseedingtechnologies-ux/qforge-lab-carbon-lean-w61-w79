@@ -1,0 +1,9 @@
+'QForgeWave67.alleven_cyclic_alternating_parity_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave67.gf2_stabilizer_polish_preserves_css_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QForgeWave67.c60_n480_k14_exact_d22_completeness_and_kd2_gt14' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'QForgeWave67.wave64_crown_clifford_and_ub_siege_invariants' does not depend on any axioms
+'QForgeWave67.mutant_M87_wave64_alleven_parity_and_d22_sharpness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
