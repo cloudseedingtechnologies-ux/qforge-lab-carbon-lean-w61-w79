@@ -1,0 +1,430 @@
+{
+ "schema": "recheck_2026-12-14_lean436_v2",
+ "date": "2026-12-14",
+ "QPU": false,
+ "wrapper_v2_sha256": "9f3996f3337126fabbee0e03d179a2eebc2c24fad514fce7feb2cadddc90cde3",
+ "cone_checker_sha256": "52f79b3b5ed5a9800c7367278f4862d38ef4517688cf2bd1c230c83b1a51b3ac",
+ "selftest_sha256": "c0e7def8ec5a36610ef3fbb1d3901c3cf287038b8d1a0f5baf8f04c2760d5ea7",
+ "wrapper_versions": {
+  "node-a_lean436-check.sh": "7c6a119b10642066b3c2ac51c6261e6f47797fc043b8e18cd3bab631538fff64 (2026-11-26, unqualified declaration extractor)",
+  "node-b_lean436-check.sh": "32be7618b965ec23122819fb3cf2072848f45107f3ea8067e962f2aa1c2ec93c (2026-12-02, namespace-aware extractor + vacuous-export guard)",
+  "node-b_backup_of_old": "7c6a119b10642066b3c2ac51c6261e6f47797fc043b8e18cd3bab631538fff64 (lean436-check.sh.bak-2026-12-02, identical to node-a current)"
+ },
+ "leanexport_sha256_both_nodes": "8298d4412a1f8986b5dbfd1d9925211778d8d320fc47b72040c8fdfdd5b603d5",
+ "nanoda_sha256_both_nodes": "8241c5e6baa29490aa118d382f97961b208ae730fdb96545c2abed74c9ece5a8",
+ "root_cause": "The node-a wrapper (Nov 26) extracts declaration names with an unqualified awk pattern, so declarations inside `namespace X` are requested from leanexport without their namespace prefix. leanexport panics (Constant X not found) but exits 0 and leaves a 173-byte header-only export; nanoda accepts that empty export, so the wrapper printed LEAN_OK_NANODA_OK. node-b received a namespace-aware wrapper on 2026-12-02 (fully qualified names plus a guard that rejects exports with fewer declaration records than requested). leanexport and nanoda_bin are byte-identical on both machines, so the difference is the wrapper version, not the exporter.",
+ "selftest": {
+  "node-a": "SELFTEST_PASS: honest non-namespace PASS (export 30524011 B); honest namespace PASS (export 11320015 B, 3068 decl entries, 5/5 requested present); planted error FAIL rc=1; old node-a wrapper on the namespace file rc=0 LEAN_OK_NANODA_OK with 173 B export; cone checker rejects header-only export and missing declaration",
+  "node-b": "SELFTEST_PASS: same results, except the node-b current wrapper on the namespace file exports 11320015 B (it is already namespace-aware). The node-b backup of the Nov 26 wrapper reproduces the 173 B empty export."
+ },
+ "subject": "qforge-lab-carbon-lean-w61-w79, 19 proofs (#81-#99), HEAD 459dc622c405b977108c2e661bad2b9e8970c1ae",
+ "v2_pass_nodea": 19,
+ "v2_pass_nodeb": 19,
+ "total": 19,
+ "nodea_nodeb_export_bytes_identical": 19,
+ "sealed_nodeb_export_bytes_equal_v2": 19,
+ "earlier_nodea_wrapper_passes_empty": 18,
+ "earlier_note": "The earlier corrected dual-kernel recheck published in this repo (logs/dual_kernel, 19/19 PASS) used fully qualified names and was not empty; the empty passes were the first pass with the node-a Nov 26 wrapper (logs_wrapper_first_pass).",
+ "verdict": "19/19 pass the fixed wrapper on node-a and on node-b with identical export sizes, equal to the sealed node-b logs. 18/19 earlier node-a wrapper passes (Wave62-Wave79) were empty 173 B exports reported as LEAN_OK_NANODA_OK; all 18 now pass for real.",
+ "rows": [
+  {
+   "file": "Carbon_Wave61_MedianMirrorExactD20_SecDedMetacheck_And_FTClifford",
+   "namespace": false,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 30524128,
+   "nodea_decls": 7301,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 30524128,
+   "nodeb_decls": 7301,
+   "nodea_first_pass_export_bytes": 30586221,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave58/lean436_Carbon_Wave61_MedianMirrorExactD20_SecDedMetacheck_And_FTClifford.log",
+   "sealed_export_bytes": 30524128,
+   "sealed_decls": 7301,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "d8b1bd848ba8e805ade045fb159547983749a0f9e552330bf926bc0cb1f94dd5",
+   "earlier_nodea_wrapper_pass_was_empty": false
+  },
+  {
+   "file": "Carbon_Wave62_SignAwareSecDed_C90ExactD20_And_TeleportedCZ",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 64951977,
+   "nodea_decls": 15160,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 64951977,
+   "nodeb_decls": 15160,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave59/lean436_Carbon_Wave62_SignAwareSecDed_C90ExactD20_And_TeleportedCZ.log",
+   "sealed_export_bytes": 64951977,
+   "sealed_decls": 15160,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "f4547fd437a9ba59149278247136c31ed713ddbcca04ce052157d09883afef9d",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave63_MultiTileL2Factory_SignAwareLSE_And_FrontierD24",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 53705178,
+   "nodea_decls": 12556,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 53705178,
+   "nodeb_decls": 12556,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave60/lean436_Carbon_Wave63_MultiTileL2Factory_SignAwareLSE_And_FrontierD24.log",
+   "sealed_export_bytes": 53705178,
+   "sealed_decls": 12556,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "5c7b3d77e7190f420a1befc846803baeb209e982d6a99200585a0fccca81ed95",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave64_DistanceGuidedBMMA_AdaptiveArmFSecDed_And_AutCliffordCert",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 48085728,
+   "nodea_decls": 11543,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 48085728,
+   "nodeb_decls": 11543,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave61/lean436_Carbon_Wave64_DistanceGuidedBMMA_AdaptiveArmFSecDed_And_AutCliffordCert.log",
+   "sealed_export_bytes": 48085728,
+   "sealed_decls": 11543,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "aace3ace4115cba7405a60134541ae306d830edf94c58fff4bd554d9a419501e",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave65_ExactD22EvenParity_XZIsometry_T10MedianMirror_And_PerTileRescue",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 53439815,
+   "nodea_decls": 12575,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 53439815,
+   "nodeb_decls": 12575,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave62/lean436_Carbon_Wave65_ExactD22EvenParity_XZIsometry_T10MedianMirror_And_PerTileRescue.log",
+   "sealed_export_bytes": 53439815,
+   "sealed_decls": 12575,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "8825de662d13ae4660a92f3ba111be31246bff16dc3c339ee4bd292f10f3cf87",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave66_Red512SoA_T9Mirror_PerTileT6Scaling_And_C72D22Crown",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 20067100,
+   "nodea_decls": 4544,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 20067100,
+   "nodeb_decls": 4544,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave63/lean436_Carbon_Wave66_Red512SoA_T9Mirror_PerTileT6Scaling_And_C72D22Crown.log",
+   "sealed_export_bytes": 20067100,
+   "sealed_decls": 4544,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "bfeb16a7a95c334dcf103b705f4870409b76697afcd0956deb6ceae49ca2ed01",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave67_AllEvenCosetFamily_NoiseInjUBSoundness_And_DoubleD22Frontier",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 25332982,
+   "nodea_decls": 6178,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 25332982,
+   "nodeb_decls": 6178,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave64/lean436_Carbon_Wave67_AllEvenCosetFamily_NoiseInjUBSoundness_And_DoubleD22Frontier.log",
+   "sealed_export_bytes": 25332982,
+   "sealed_decls": 6178,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "df2be9af67241cd7b3488dbee7caa327be1c0f84d7563d4abf92cbf32c2f9b06",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave68_Red256SoA_TrueExactD22_KD2Gt20_And_C66D22Frontier",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 7520781,
+   "nodea_decls": 2059,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 7520781,
+   "nodeb_decls": 2059,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave65/lean436_Carbon_Wave68_Red256SoA_TrueExactD22_KD2Gt20_And_C66D22Frontier.log",
+   "sealed_export_bytes": 7520781,
+   "sealed_decls": 2059,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "e06a21094656ee96a3ea3bbad1a16598a9bdf5956940276e2ef47e4710ecfaf3",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave69_C66AllQubitClifford_12TickHCNOT_And_C68D22Frontier",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 18442115,
+   "nodea_decls": 4689,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 18442115,
+   "nodeb_decls": 4689,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave66/lean436_Carbon_Wave69_C66AllQubitClifford_12TickHCNOT_And_C68D22Frontier.log",
+   "sealed_export_bytes": 18442115,
+   "sealed_decls": 4689,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "34f38a097ba1ddd025f61e3083fd600c509cb1b12bd011be89947785d83e9e1f",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave70_UnlimitedTiles_KestenStigumTannerTree_SoftChannel204_And_C68Crown",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 50724912,
+   "nodea_decls": 12066,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 50724912,
+   "nodeb_decls": 12066,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave67/lean436_Carbon_Wave70_UnlimitedTiles_KestenStigumTannerTree_SoftChannel204_And_C68Crown.log",
+   "sealed_export_bytes": 50724912,
+   "sealed_decls": 12066,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "10e2b5426fa0358251316028fb8bc065465b874e7d21a63a0e3498abf4a7e11f",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave71_SInvariantOrbitQuotient_UniversalIndex2AllEven_And_DoubleD22Frontier",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 26105033,
+   "nodea_decls": 6216,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 26105033,
+   "nodeb_decls": 6216,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave68/lean436_Carbon_Wave71_SInvariantOrbitQuotient_UniversalIndex2AllEven_And_DoubleD22Frontier.log",
+   "sealed_export_bytes": 26105033,
+   "sealed_decls": 6216,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "2b239f6ecdfdda3480c1e744a26561996bd830412bc5592f74ae31e3db1cf7ca",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave72_WorldFirstExactD24_S6ZeroNullityInlineQ64_And_C78Crown",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 21412504,
+   "nodea_decls": 5294,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 21412504,
+   "nodeb_decls": 5294,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave69/lean436_Carbon_Wave72_WorldFirstExactD24_S6ZeroNullityInlineQ64_And_C78Crown.log",
+   "sealed_export_bytes": 21412504,
+   "sealed_decls": 5294,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "9a1cf2e42f1284fba775d40efca385be97764676b2284a00f4e17d612430d47b",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave73_MultiFamilyCosetXZIso_DPBandPartition_And_C76Slab18",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 19849685,
+   "nodea_decls": 5007,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 19849685,
+   "nodeb_decls": 5007,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave70/lean436_Carbon_Wave73_MultiFamilyCosetXZIso_DPBandPartition_And_C76Slab18.log",
+   "sealed_export_bytes": 19849685,
+   "sealed_decls": 5007,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "2db3ae01292d14c777512e2a0484c1aa6f9a7239e7b2ac14c34bc2b8d20342e2",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave74_WarpCoopSplit32_TrueExactD24C54_And_Slabs19_20",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 14697746,
+   "nodea_decls": 3502,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 14697746,
+   "nodeb_decls": 3502,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave71/lean436_Carbon_Wave74_WarpCoopSplit32_TrueExactD24C54_And_Slabs19_20.log",
+   "sealed_export_bytes": 14697746,
+   "sealed_decls": 3502,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "c47c83c190912ff4f2882b716514f85283b462f5525b69f3b08764c437645b6d",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave75_S3C2_TrueExactD24_UniversalQuotient_And_Slabs21_22",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 17983984,
+   "nodea_decls": 4570,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 17983984,
+   "nodeb_decls": 4570,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave72/lean436_Carbon_Wave75_S3C2_TrueExactD24_UniversalQuotient_And_Slabs21_22.log",
+   "sealed_export_bytes": 17983984,
+   "sealed_decls": 4570,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "c203442adf16c22d15b3e455fe4cbc18ba5b1031e8bc922f9bda0c1c570493bd",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave76_C84S3_ExactD24_DoubleA4C3_BktJoin_Slabs23_24",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 10996330,
+   "nodea_decls": 2815,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 10996330,
+   "nodeb_decls": 2815,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave73/lean436_Carbon_Wave76_C84S3_ExactD24_DoubleA4C3_BktJoin_Slabs23_24.log",
+   "sealed_export_bytes": 10996330,
+   "sealed_decls": 2815,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "91612888f244a62d0fdad879bcc26ee1886c072b219eb1f77c3a2f6fc76fa265",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave77_CompactSlot4B_C84A4K18_D22_And_Slabs25_26",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 8330030,
+   "nodea_decls": 2299,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 8330030,
+   "nodeb_decls": 2299,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave74/lean436_Carbon_Wave77_CompactSlot4B_C84A4K18_D22_And_Slabs25_26.log",
+   "sealed_export_bytes": 8330030,
+   "sealed_decls": 2299,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "3a0167768f2832c13dd6f4ff7d2f7a0f109c41bb0ab3a7d4d9c288fc985d4222",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave78_QuadIA64_S3C2_K22_C72D24_And_Slabs27_28",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 7762249,
+   "nodea_decls": 2117,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 7762249,
+   "nodeb_decls": 2117,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave75/lean436_Carbon_Wave78_QuadIA64_S3C2_K22_C72D24_And_Slabs27_28.log",
+   "sealed_export_bytes": 7762249,
+   "sealed_decls": 2117,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "a874790b7c32ae067796f65ea8e53acbf1e7642bc6339fb15dffc58150a740bc",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  },
+  {
+   "file": "Carbon_Wave79_L2StateCoop_C60K14D24_S3K18D22_And_Slabs29_30",
+   "namespace": true,
+   "nodea_v2": "LEAN_OK_NANODA_OK",
+   "nodea_export_bytes": 11320051,
+   "nodea_decls": 3068,
+   "nodeb_v2": "LEAN_OK_NANODA_OK",
+   "nodeb_export_bytes": 11320051,
+   "nodeb_decls": 3068,
+   "nodea_first_pass_export_bytes": 173,
+   "nodea_first_pass_verdict": "LEAN_OK_NANODA_OK",
+   "sealed_nodeb_log": "wave76/lean436_Carbon_Wave79_L2StateCoop_C60K14D24_S3K18D22_And_Slabs29_30.log",
+   "sealed_export_bytes": 11320051,
+   "sealed_decls": 3068,
+   "node_v2_runs": [
+    "node-a",
+    "node-b"
+   ],
+   "sha256": "9a1e4830b9643fda8fa11cfd3e672abcb85953186b80608d973d770068b74768",
+   "earlier_nodea_wrapper_pass_was_empty": true
+  }
+ ]
+}
